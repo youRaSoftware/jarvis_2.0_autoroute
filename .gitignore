@@ -173,3 +173,7 @@ CLAUDE.md
 !.fvmrc
 !.gitignore
 !.cursorrules
+!.run/*.run.xml
+!.claude/
+!.cursor/
+!.vscode/
